@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎨 LIVE THEMES — OPencode DESKTOP
+# 🎨 LIVE THEMES — Opencode DESKTOP
 
 ### *Pixel-art wallpaper plugin for OpenCode Desktop dengan 9 scene animasi*
 
