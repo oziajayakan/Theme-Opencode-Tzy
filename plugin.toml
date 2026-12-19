@@ -1,0 +1,12 @@
+id = "live-themes"
+name = "Live Themes"
+version = "1.0.0"
+contract = "1.22"
+description = "Nine live cell-by-cell pixel wallpapers behind OpenCode: Moonlit, Clawd, Cloud Drift, Honu Lagoon, Koi Pond, Jellyfish, Lantern Night, Fireflies and Neon Rain."
+entry = "init.js"
+capabilities = ["shaders"]
+os = ["windows", "macos", "linux"]
+
+[[stores]]
+name = "settings"
+scope = "global"
